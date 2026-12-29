@@ -158,7 +158,7 @@ doc "Awesome ML Engineering" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
     | You can tune link checking behavior in `lychee.toml`.
     |
     | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
