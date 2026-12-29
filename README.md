@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, frameworks, platforms, research, workflows, and learning resources for Machine Learning Engineering.
+
+Machine Learning Engineering bridges software engineering, data engineering, MLOps, and artificial intelligence to build, deploy, monitor, and maintain machine learning systems in production. It focuses on turning models into reliable, scalable, secure, and maintainable applications.
+
+This list is intended for machine learning engineers, software engineers, MLOps practitioners, data scientists, AI engineers, researchers, platform teams, and technical leaders building production ML systems.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [ML Frameworks](#ml-frameworks)
@@ -20,14 +28,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, frameworks, platforms, research, workflows, and learning resources for Machine Learning Engineering.
-
-Machine Learning Engineering bridges software engineering, data engineering, MLOps, and artificial intelligence to build, deploy, monitor, and maintain machine learning systems in production. It focuses on turning models into reliable, scalable, secure, and maintainable applications.
-
-This list is intended for machine learning engineers, software engineers, MLOps practitioners, data scientists, AI engineers, researchers, platform teams, and technical leaders building production ML systems.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## ML Frameworks
 
