@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of tools, frameworks, platforms, research, workflows, and learning resources for Machine Learning Engineering.
 
@@ -10,7 +10,7 @@ Machine Learning Engineering bridges software engineering, data engineering, MLO
 
 This list is intended for machine learning engineers, software engineers, MLOps practitioners, data scientists, AI engineers, researchers, platform teams, and technical leaders building production ML systems.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -154,16 +154,16 @@ Organizations, projects, and communities supporting ML Engineering.
 
 ## Related Awesome Lists
 
-- [Awesome Machine Learning](https://github.com/brandonhimpfen/awesome-machine-learning) — A comprehensive list of libraries, frameworks, and tools for machine learning.
-- [Awesome MLOps](https://github.com/brandonhimpfen/awesome-mlops) — Tools, frameworks, platforms, and resources for Machine Learning Operations.
-- [Awesome AI Infrastructure](https://github.com/brandonhimpfen/awesome-ai-infrastructure) — Resources for building scalable AI infrastructure.
-- [Awesome LLMOps](https://github.com/brandonhimpfen/awesome-llmops) — Tools, frameworks, platforms, and resources for Large Language Model Operations.
-- [Awesome Data Engineering](https://github.com/brandonhimpfen/awesome-data-engineering) — Tools, platforms, and learning resources for data engineering.
-- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Tools, datasets, workflows, and learning resources for data science.
-- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — A general list of resources, libraries, and tools for artificial intelligence.
-- [Awesome AI Research Tools](https://github.com/brandonhimpfen/awesome-ai-research-tools) — Tools and platforms supporting AI and ML research.
-- [Awesome Deep Learning](https://github.com/brandonhimpfen/awesome-deep-learning) — Resources and frameworks for deep learning.
-- [Awesome Generative AI](https://github.com/brandonhimpfen/awesome-generative-ai) — Tools, models, datasets, papers, and resources related to generative AI.
+- [Awesome Machine Learning](https://github.com/awelist/awesome-machine-learning) — A comprehensive list of libraries, frameworks, and tools for machine learning.
+- [Awesome MLOps](https://github.com/awelist/awesome-mlops) — Tools, frameworks, platforms, and resources for Machine Learning Operations.
+- [Awesome AI Infrastructure](https://github.com/awelist/awesome-ai-infrastructure) — Resources for building scalable AI infrastructure.
+- [Awesome LLMOps](https://github.com/awelist/awesome-llmops) — Tools, frameworks, platforms, and resources for Large Language Model Operations.
+- [Awesome Data Engineering](https://github.com/awelist/awesome-data-engineering) — Tools, platforms, and learning resources for data engineering.
+- [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Tools, datasets, workflows, and learning resources for data science.
+- [Awesome AI](https://github.com/awelist/awesome-ai) — A general list of resources, libraries, and tools for artificial intelligence.
+- [Awesome AI Research Tools](https://github.com/awelist/awesome-ai-research-tools) — Tools and platforms supporting AI and ML research.
+- [Awesome Deep Learning](https://github.com/awelist/awesome-deep-learning) — Resources and frameworks for deep learning.
+- [Awesome Generative AI](https://github.com/awelist/awesome-generative-ai) — Tools, models, datasets, papers, and resources related to generative AI.
 
 ## Contribute
 
